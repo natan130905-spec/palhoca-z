@@ -1,0 +1,14 @@
+{
+  "appId": "io.github.palhocaz.jogo",
+  "appName": "Palhoça Z",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "ios": {
+    "contentInset": "never",
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}

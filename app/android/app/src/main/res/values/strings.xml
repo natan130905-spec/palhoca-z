@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Palhoça Z</string>
+    <string name="title_activity_main">Palhoça Z</string>
+    <string name="package_name">io.github.palhocaz.jogo</string>
+    <string name="custom_url_scheme">io.github.palhocaz.jogo</string>
+</resources>
