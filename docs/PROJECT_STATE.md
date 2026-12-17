@@ -11,6 +11,8 @@
 > App 1.0 (2026-12-17): `app/` (Capacitor 9) — Android AAB/APK assinados (targetSdk 37), projeto iOS pronto para Xcode (precisa Mac).
 > Passo a passo em `app/LEIA-ME.md`. Chave de envio fora do git (`app/chave/`). Política: `game/privacidade.html`.
 > Teste do www do app com rede de fora bloqueada: 0 pedidos externos, 0 erros, abertura roda.
+> v35.1 / app 1.0.1 (versionCode 2): caixa da conversa do Osni some com o celular aberto (a voz continua) e a última fala
+> ("abre esse celular aí") termina ao abrir o celular; caixa acima da camada do celular (z 8).
 > Publicar: copiar `game/` para o repositório `palhoca-z-jogo`. Ao mudar arquivo listado em `game/sw.js` (ARQ),
 > atualizar o hash sha1 (12 letras) e trocar o BUILD em `game/sw.js` e `game/js/inicio.js`.
 
