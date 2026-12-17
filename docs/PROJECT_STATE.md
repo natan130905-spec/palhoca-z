@@ -5,6 +5,9 @@
 > Versões depois desta cópia: v32 (zumbis novos e furtividade, cabine do carro, 7 chefes, mineração, tela de fabricar,
 > sons do inventário, parkour e escada), v33 (abertura nova, Osni com voz gravada, tutorial, sem "surgir do nada",
 > cache por service worker), v34 (armas mais fáceis de achar: `game/js/loot.js`).
+> v35 (2026-12-17): começa só com o celular (`items.js` STARTING_KIT); taco no chão ao acordar (`historia.js` `_tacoAoAcordar`)
+> e no ponto inicial (`invui.js`); botão "Novo jogo" no menu (`main.js` SAVES_JOGO + `index.html`). Teste leve com Playwright
+> (`?historia=1`, pois a história desliga sob webdriver): save apagado, abertura roda, mochila = celular, taco a 1,4 m, 0 erros.
 > Publicar: copiar `game/` para o repositório `palhoca-z-jogo`. Ao mudar arquivo listado em `game/sw.js` (ARQ),
 > atualizar o hash sha1 (12 letras) e trocar o BUILD em `game/sw.js` e `game/js/inicio.js`.
 
